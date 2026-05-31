@@ -1,0 +1,8 @@
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\bin\Debug\Sistema de Registro de Compras.exe.config
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\bin\Debug\Sistema de Registro de Compras.exe
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\bin\Debug\Sistema de Registro de Compras.pdb
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\obj\Debug\Sistema de Registro de Compras.csproj.AssemblyReference.cache
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\obj\Debug\Sistema de Registro de Compras.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\obj\Debug\Sistema de Registro de Compras.exe
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\obj\Debug\Sistema de Registro de Compras.pdb
+C:\Users\USER\Documents\T2-fundamentos\Sistema de Registro de Compras\Sistema de Registro de Compras\obj\Debug\Sistema de Registro de Compras.exe.config
